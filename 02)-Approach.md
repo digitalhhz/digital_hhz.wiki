@@ -1,0 +1,9 @@
+## Priorities
+
+One big point is the implementation of a sensor / actuator infrastructure for the acquisition and evaluation of the environment and data. Therefore we have to know how the different components can be connected with each other, which information do we need and in which format should they be provided. We want to digitize the most significant rooms like the kitchen and the rooms 125 and 120. After the realization of the infrastructure in the different rooms we want to develop a mobile app as a central point to use the infrastructure in different contexts. This is the second big priority. It is timed for the second part of the project. To be able to get information from the sensors directly to your smartphone a mobile app will help by the interaction between you and the infrastructure.
+
+## Methodology
+
+The technical methodology is a wireless connection of various sensors using Arduino modules and Raspberry Pis. For getting a closer look to the technical stuff, you need to look for the topic [Software for Digital HHZ](https://github.com/Bariumm/HHZ_IoT/wiki/05%29%20Software%20for%20Digital%20HHZ) or [Infrastructure Digital HHZ](https://github.com/Bariumm/HHZ_IoT/wiki/06%29%20Infrastructure%20Digital%20HHZ).
+Then we have the mobile application for controlling sensors and providing services. Therefore we will explain more in detail after the second part of the project.
+Our methodology of how we are working together is the usage of Trello to assign tasks to all group members, to collect ideas and to see the statuses of the different tasks. We use this Wiki to document our proceeding and the results and the GitHub Repository for our programming code.
