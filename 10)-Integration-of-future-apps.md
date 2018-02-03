@@ -73,4 +73,4 @@ client.on('message', function (topic, message) {
 })
 ```
 
-It is recommended to use handler functions to filter, parse of validate messages or open and close MQTT connections (or rather release them back into the connection pool) via `client.end()`.
+It is recommended to use handler functions to filter, parse or validate messages as well as open and close MQTT connections (or rather release them back into the connection pool) via `client.end()`.
