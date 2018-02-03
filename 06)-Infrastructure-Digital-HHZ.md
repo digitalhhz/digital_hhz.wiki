@@ -47,7 +47,7 @@ The ESP8266 is a compute unit with an integrated radio module. The ESP8266’s p
 
 ![Sensor Case1](https://github.com/digitalhhz/digital_hhz/blob/master/Documentation/Pictures/Infrastructure%20Digital%20HHZ/SensorCase1.png)
 
-![Sensor Case2](https://github.com/digitalhhz/digital_hhz/blob/master/Documentation/Pictures/Infrastructure%20Digital%20HHZ/SensorCase2.png)
+![Sensor Case2](https://github.com/digitalhhz/digital_hhz/blob/master/Documentation/Pictures/Infrastructure%20Digital%20HHZ/SensorCase2.jpg)
 
 
 ## Server
