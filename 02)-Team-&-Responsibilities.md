@@ -1,6 +1,6 @@
 Our team assembled in October 2016 when the project “Digital HHZ” was kicked off at Herman Hollerith Zentrum in Böblingen.
 
-The team consists of six members with the following responsibilities (P1 denotes the responsibilities during the first project phase): 
+The team consists of six members with the following responsibilities (P1 denotes the responsibilities during the first project phase, P2 denotes the responsibilities during the second project phase): 
 
 1. **Abderraouf**
    * P1: Setup network
