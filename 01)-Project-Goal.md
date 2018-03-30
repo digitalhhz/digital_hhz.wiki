@@ -1,9 +1,8 @@
-## Entire Project
+## Overall project goal
 
-The entire Project Goal is to support the Digital Transformation in research and teaching at the HHZ. Digital transformation is one of the most important issues at the moment. Several enterprises have to extend their processes to be able to keep up with modern digitized companies and to satisfy the requirements of the customers. 
-So the HHZ also wants to strengthens its public image and wants to show that the courses offered have a focus on such relevant topics. Another goal is to be related to current research activities and lectures. The project tries to support teaching and research through digitization.
+Digital HHZ is a one-year student project that was conducted at the Herman Hollerith Zentrum (HHZ) in Böblingen, Germany. Our overall project goal was to advance Digitalization in research and teaching and benefit from its advantages. We therefore have implemented a digital environment, denoted as Digital HHZ platform. Our intention was to provide a robust platform on which basis future digital services can be developed and integrated. These can then be consumed by students, lecturers and further interested stakeholders as part of their daily academic operations.
 
-## Part 1
+## Part 1 (P1)
 
 First we want to do some organizational stuff and answer questions like "Why is our project important for the HHZ right now?" or "What is the value of our project?". To answer these questions we created a Business Model Canvas, a Value Proposition Canvas and a Service Blueprint for our project. You can see the results at the page [Service Design](https://github.com/digitalhhz/digital_hhz/wiki/04%29-Service-Design). Then we want to create sensor cases with a 3D printer.
 
