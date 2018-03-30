@@ -15,7 +15,7 @@ The team consists of six members with the following responsibilities (P1 denotes
    * P1: Sensor planning and setup
    * P1: Network infrastructure
    * P1: HHZ blueprint
-   * P1: 1Documentation (Infrastructure Digital HHZ, Lessons Learned)
+   * P1: Documentation (Infrastructure Digital HHZ, Lessons Learned)
 4. **Natascha**
    * P1: Planning of Hackathon Integration
    * P1: GitHub wiki coordination
