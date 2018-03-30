@@ -1,6 +1,6 @@
 # Digital HHZ #
 
-Digital HHZ is a project of students at the Herman-Hollerith-Zentrum in Böblingen. It revolves around the digital transformation of research and studies at HHZ.
+Digital HHZ is a one-year student project that was conducted at the Herman Hollerith Zentrum (HHZ) in Böblingen, Germany. The overall project goal was to advance Digitalization in research and teaching as well as to benefit from its advantages.
 
 ![Problem](https://github.com/digitalhhz/digital_hhz/blob/master/Documentation/Pictures/Home/Problem.png)
 
@@ -9,4 +9,4 @@ The second part of the project is the development of a mobile app as a central t
 
 ![HA App](https://github.com/digitalhhz/digital_hhz/blob/master/Documentation/Pictures/Home/HomeAssistantApp.png)
 
-The aspired benefit is a stronger external representation of HHZ as a leading institution concerned with digitization and the Internet of Things. Also, the Digital HHZ is supposed to support both research projects and lectures at the institution.
+The aspired benefit is a stronger external representation of HHZ as a leading institution concerned with digitalization and the Internet of Things. Also, the Digital HHZ is supposed to support both research projects and lectures at the institution.
