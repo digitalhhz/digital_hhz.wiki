@@ -1,36 +1,37 @@
-Our team was assembled in October 2016 when the project “Digital HHZ” was kicked off at Herman Hollerith Zentrum in Böblingen.
+Our team assembled in October 2016 when the project “Digital HHZ” was kicked off at Herman Hollerith Zentrum in Böblingen.
 
-The team consists of six members with the following responsibilities: 
-1. Abderraouf:
-   * Setup network
-   * Documentation (Software for Digital HHZ)
-   * Presentation
-2. Julia:
-   * Planning and programming for Hackathon Integration
-   * Home Assistant Dashboard
-   * GitHub wiki coordination and structure
-   * Documentation (Team & Responsibilities, Hackathon Projects, Lessons Learned)
-3. Manh:
-   * Sensor planning and setup
-   * Network infrastructure
-   * HHZ blueprint
-   * Documentation (Infrastructure Digital HHZ, Lessons Learned)
-4. Natascha:
-   * Planning of Hackathon Integration
-   * GitHub wiki coordination
-   * Documentation (Project Goal, Approach, Outlook)
-   * Presentation
-5. Peter:
-   * Sensor connectivity
-   * Network infrastructure
-   * Server setup and administration
-   * Home Assistant setup
-   * Documentation (Infrastructure Digital HHZ, Lessons Learned)
-6. Valeria:
-   * Design Arduino cases
-   * Business Model Canvas / Value Proposition
-   * Documentation (Service Design)
-   * Presentation
+The team consists of six members with the following responsibilities (P1 denotes the responsibilities during the first project phase, P2 the responsibilities during the second project phase): 
+
+1. **Abderraouf**
+   * P1: Setup network
+   * P1: Documentation (Software for Digital HHZ)
+   * P1: Presentation
+2. **Julia**
+   * P1: Planning and programming for Hackathon integration
+   * P1: Home Assistant Dashboard
+   * P1: GitHub wiki coordination and structure
+   * P1: Documentation (Team & Responsibilities, Hackathon Projects, Lessons Learned)
+3. **Manh**
+   * P1: Sensor planning and setup
+   * P1: Network infrastructure
+   * P1: HHZ blueprint
+   * P1: 1Documentation (Infrastructure Digital HHZ, Lessons Learned)
+4. **Natascha**
+   * P1: Planning of Hackathon Integration
+   * P1: GitHub wiki coordination
+   * P1: Documentation (Project Goal, Approach, Outlook)
+   * P1: Presentation
+5. **Peter**
+   * P1: Sensor connectivity
+   * P1: Network infrastructure
+   * P1: Server setup and administration
+   * P1: Home Assistant setup
+   * P1: Documentation (Infrastructure Digital HHZ, Lessons Learned)
+6. **Valeria**
+   * P1: Design Arduino cases
+   * P1: Business Model Canvas / Value Proposition
+   * P1: Documentation (Service Design)
+   * P1: Presentation
 
 Tasks were distributed according to the prior knowledge and experiences of each team member as well as what they wished to work on. The roles and responsibilities evolved over the course of the project depending on the project’s status and objectives at the time.
 
