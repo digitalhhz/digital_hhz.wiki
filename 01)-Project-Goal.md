@@ -4,10 +4,20 @@ Digital HHZ is a one-year student project that was conducted at the Herman Holle
 
 ## Part 1 (P1)
 
-First we want to do some organizational stuff and answer questions like "Why is our project important for the HHZ right now?" or "What is the value of our project?". To answer these questions we created a Business Model Canvas, a Value Proposition Canvas and a Service Blueprint for our project. You can see the results at the page [Service Design](https://github.com/digitalhhz/digital_hhz/wiki/04%29-Service-Design). Then we want to create sensor cases with a 3D printer.
+The first part of the project (Apr. 2014 – Sep. 2017) aimed at developing and rolling out the Digital HHZ platform to leverage Digitalization in research and teaching. We have therefore conducted several activities:
 
-One of the big topics for the first part of the project is the installation of the sensors and to create a network in room 125. After that we had to set up the needed technology for having a working infrastructure with all regarded components. The next step is to merge two projects originating in this year‘s IoT Hackathon. More information about that you will find on the page [Hackathon Projects](https://github.com/digitalhhz/digital_hhz/wiki/07%29-Hackathon-Projects).
+* As groundwork, we have elaborated a Business Model Canvas, a Value Proposition Canvas and a Service Blueprint to answer questions such as “Why is the project relevant to the HHZ” or “What is the added value of our project”?
+* We have developed an architecture comprising hardware and software components for building a digital environment.
+* We have implemented the Digital HHZ environment based on the priorly elaborated architecture: First, we have set up the required server and network infrastructure at the HHZ. We then have implemented the corresponding software components. Lastly, we have built our sensor infrastructure, rolled it out and integrated it into the existing environment.
+* We have designed and produced 3D-printed cases to protect our sensor infrastructure from physical damages.
+* We have merged two HHZ hackathon projects (farbenFROH and StayFocused) to a single solution and integrated it into the Digital HHZ environment.
 
-## Part 2
 
-Part 2 is to be started in October 2017. It will be completed in April 2018 and this GitHub will be updated accordingly when information becomes available.
+## Part 2 (P2)
+
+The second part of the project (Oct. 2017 – Apr. 2018) was built upon the initial Digital HHZ platform that was developed and rolled out during the first part. Our goal was to provide further capabilities. We have therefore extended the Digital HHZ platform by various services and functionalities:
+
+* We have developed an automated routine which creates compressed backups of our internal Home Assistant DB, uploads the archives to a Dropbox share and performs cleaning procedures for the DB. This allows to keep the DB in good order as well as to provide the backups for further uses, e.g. statistical analyses.
+* We have set up an additional server which is available to the general public, denoted as public Digital HHZ server. It hosts several functionalities for our Digital HHZ environment, e.g. for the mobile app and the public Digital HHZ website.
+* We have developed a publicly available website which visualizes some of the sensor data gathered at the HHZ. It serves as an entry point to draw attention to the Digital HHZ project and provide more information on its background.
+* We have developed a basic mobile application, available for Android and iOS. It serves as an entry point to consume some of the services provided by the Digital HHZ environment, e.g. sensor data gathered at the HHZ. Our goal is to provide an app on which basis future services can be integrated.
