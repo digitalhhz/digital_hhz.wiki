@@ -1,5 +1,7 @@
 # Digital HHZ #
 
+<script src="https://youtu.be/J6Np9_-ZzRM"></script>
+
 <video src="https://youtu.be/J6Np9_-ZzRM" poster="https://github.com/digitalhhz/digital_hhz/blob/master/Documentation/Pictures/Home/Screenshot_Video.PNG" width="320" height="200" controls preload></video>
 
 Digital HHZ is a one-year student project that was conducted at the Herman Hollerith Zentrum (HHZ) in Böblingen, Germany. The overall project goal was to advance Digitalization in research and teaching as well as to benefit from its advantages.
