@@ -1,6 +1,6 @@
 # Digital HHZ #
 
-<script src="https://youtu.be/J6Np9_-ZzRM"></script>
+<script src="Digitalization_in_research_and_teaching.mp4"></script>
 
 <video src="https://youtu.be/J6Np9_-ZzRM" poster="https://github.com/digitalhhz/digital_hhz/blob/master/Documentation/Pictures/Home/Screenshot_Video.PNG" width="320" height="200" controls preload></video>
 
