@@ -6,8 +6,8 @@ Digital HHZ is a one-year student project that was conducted at the Herman Holle
 
 ![Problem](https://github.com/digitalhhz/digital_hhz/blob/master/Documentation/Pictures/Home/Problem.png)
 
-In the first part of this project, a sensor and actor infrastructure is to be implemented which will record and evaluate IoT data, primarily concerning factors such as light and air quality which heavily impact the working and learning environment at HHZ. To this end, multiple sensors are connected via Arduino modules to a central instance of the Home Assistant software.
-The second part of the project is the development of a mobile app as a central touchpoint between humans and the IoT environment. It will enable usage of the previously established infrastructure in various contexts, for example it will allow to remotely access the sensor infrastructure as well as consume IoT-related services.
+In the first part of this project, a sensor and actor infrastructure is implemented which records and evaluates IoT data, primarily concerning factors such as light and air quality which heavily impact the working and learning environment at HHZ. To this end, multiple sensors are connected via Arduino modules to a central instance of the Home Assistant software.
+The second part of the project is the development of a mobile app as a central touchpoint between humans and the IoT environment. It enables usage of the previously established infrastructure in various contexts, for example it allows to remotely access the sensor infrastructure as well as consume IoT-related services.
 
 ![HA App](https://github.com/digitalhhz/digital_hhz/blob/master/Documentation/Pictures/Home/HomeAssistantApp.png)
 
